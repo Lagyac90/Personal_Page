@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lagya Profile</title>
+
+</head>
+<body>
+    <header>
+        <h1>Lagya Profile</h1>
+        <nav>
+            <ul>
+                <li>About Me</li>
+                <li>Hobbies</li>
+                <li>Contact</li>
+                <li>Vision</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>About Me</h2>
+            <img src="https://scontent.fiba2-1.fna.fbcdn.net/v/t39.30808-6/483510207_1886323718851967_6611605698295110772_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEHRo_Ch1QSzxJvrGlQjYo-I6epp-aKoWEjp6mn5oqhYUneOcdqPUnWl5XsZI5EbkFhiDHpRwA8fOSJFOQpjk7Z&_nc_ohc=yJBygJWbY7MQ7kNvwF6OOT0&_nc_oc=Adm7nXbzb2Dv97fIKQr6HaTdaPSzaBsQLNB4HxT1ZDuok0e_IXoiJpH8NVsog-_4dac&_nc_zt=23&_nc_ht=scontent.fiba2-1.fna&_nc_gid=lcWhpSlc2LgV12nXhcfQew&oh=00_AfeanQRw9SUt0L833x9OScDTM3y1z-kHZ_fsUCodl-S-sQ&oe=68F307D3" 
+                  width="150" height="150">
+            <p>I am a young and passionate person, with a desire to forge a career for myself in the tech space.</p>
+            <p>I have some challenges learning coding and I'm using this platform to improve my skills and knowledge.</p>
+        </section>
+
+        <section>
+            <h2>Hobbies & Interests</h2>
+            <ul>
+                <li>Watching football</li>
+                <li>Coding</li>
+                <li>Reading</li>
+                <li>Traveling</li>
+                <li>Swimming</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Contact Information</h2>
+            <div>
+                <p>
+                Email:</strong> lagyac90@gmail.com
+                </p>
+                <p>
+        Phone: 08073734401
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Vision</h2>
+            <p>To be a useful person in the society.</p>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Get In Touch</h3>
+        <p>Email: lagyac90@gmail.com</p>
+        <p>Phone: 08073734401</p>
+        <div class="social-links">
+            <a href="mailto:lagyac90@gmail.com">Email</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+        </div>
+    </footer>
+
+</body>
+</html>
